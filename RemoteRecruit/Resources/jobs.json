@@ -1,0 +1,200 @@
+[
+  {
+    "id": "100",
+    "title": "Senior iOS Engineer",
+    "company": {
+      "name": "Aurora Labs",
+      "about": "Aurora Labs builds privacy-first mobile experiences used by millions of people worldwide. We're a fully remote team that values deep work, craftsmanship, and shipping software we're proud of."
+    },
+    "location": "Remote (US)",
+    "salary": { "min": 140000, "max": 180000, "currency": "USD" },
+    "description": "We're looking for a Senior iOS Engineer to lead development of our flagship app. You'll own features end to end using SwiftUI, async/await, and a clean MVVM architecture, mentor other engineers, and help shape our mobile platform. Experience with dependency injection, modularization, and a strong testing culture is highly valued."
+  },
+  {
+    "id": "101",
+    "title": "Mobile Platform Engineer",
+    "company": {
+      "name": "Northwind",
+      "about": "Northwind powers logistics for the modern supply chain, moving freight smarter across the globe."
+    },
+    "location": "Remote (EU)",
+    "salary": { "min": 80000, "max": 110000, "currency": "EUR" },
+    "description": "Own the mobile CI/CD pipeline and developer tooling that keeps our engineers shipping fast and safely. You'll work across iOS and Android build systems, automate releases, and improve test infrastructure and code signing."
+  },
+  {
+    "id": "102",
+    "title": "iOS Developer",
+    "company": {
+      "name": "Brightwave Health",
+      "about": "Brightwave is a health-tech startup on a mission to make quality care accessible to everyone."
+    },
+    "location": "Remote (Worldwide)",
+    "salary": { "min": 90000, "max": 120000, "currency": "USD" },
+    "description": "Join a small, senior team building delightful patient-facing iOS apps from the ground up. You'll collaborate closely with design and clinical experts to turn complex workflows into simple, accessible experiences."
+  },
+  {
+    "id": "103",
+    "title": "Lead Swift Engineer",
+    "company": {
+      "name": "Cobalt Finance",
+      "about": "Cobalt Finance is reimagining personal banking for a mobile-first generation."
+    },
+    "location": "Remote (US, Canada)",
+    "salary": { "min": 160000, "max": 210000, "currency": "USD" },
+    "description": "Lead a squad of iOS engineers building secure, high-performance financial features. Strong opinions on architecture, concurrency, and automated testing are essential. You'll set technical direction and raise the bar for engineering quality."
+  },
+  {
+    "id": "104",
+    "title": "Junior iOS Developer",
+    "company": {
+      "name": "Pixel & Pine",
+      "about": "Pixel & Pine is a boutique studio crafting beautifully designed consumer apps."
+    },
+    "location": "Remote (Worldwide)",
+    "salary": { "min": 55000, "max": 75000, "currency": "USD" },
+    "description": "A great first role for an early-career iOS developer. You'll pair with senior engineers, ship real features in SwiftUI, and grow your skills in a supportive, design-led environment."
+  },
+  {
+    "id": "105",
+    "title": "Staff Mobile Engineer",
+    "company": {
+      "name": "Helios Maps",
+      "about": "Helios Maps builds the location intelligence layer behind hundreds of apps."
+    },
+    "location": "Remote (UK)",
+    "salary": { "min": 95000, "max": 130000, "currency": "GBP" },
+    "description": "As a Staff Engineer you'll drive cross-team technical initiatives, design SDK-grade APIs, and optimize rendering performance for map-heavy experiences on iOS. Deep knowledge of memory management and instrumentation expected."
+  },
+  {
+    "id": "106",
+    "title": "iOS Engineer, Payments",
+    "company": {
+      "name": "Cobalt Finance",
+      "about": "Cobalt Finance is reimagining personal banking for a mobile-first generation."
+    },
+    "location": "Remote (EU)",
+    "salary": { "min": 85000, "max": 115000, "currency": "EUR" },
+    "description": "Build and maintain the payments experience in our iOS app. You'll integrate secure payment flows, handle edge cases gracefully, and write thorough unit tests for critical business logic."
+  },
+  {
+    "id": "107",
+    "title": "Senior SwiftUI Engineer",
+    "company": {
+      "name": "Brightwave Health",
+      "about": "Brightwave is a health-tech startup on a mission to make quality care accessible to everyone."
+    },
+    "location": "Remote (US)",
+    "salary": { "min": 130000, "max": 165000, "currency": "USD" },
+    "description": "Help us build the next generation of our patient app entirely in SwiftUI. You'll champion accessibility, smooth animations, and a maintainable component library shared across the product."
+  },
+  {
+    "id": "108",
+    "title": "Contract iOS Developer",
+    "company": {
+      "name": "Drift Studio",
+      "about": "Drift Studio partners with startups to design and launch mobile products quickly."
+    },
+    "location": "Remote (Worldwide)",
+    "salary": { "min": 70, "max": 110, "currency": "USD" },
+    "description": "Six-month contract to help ship a consumer iOS app. Rate is hourly. You'll work autonomously, integrate REST APIs, and deliver polished, well-tested screens on a fast timeline."
+  },
+  {
+    "id": "109",
+    "title": "Senior iOS Engineer (On-site)",
+    "company": {
+      "name": "Lumina Studios",
+      "about": "Lumina Studios crafts award-winning games and interactive experiences from its downtown studio."
+    },
+    "location": "San Francisco, CA (On-site)",
+    "salary": { "min": 165000, "max": 215000, "currency": "USD" },
+    "description": "Join our in-studio mobile team building immersive iOS experiences. This is an on-site role with a collaborative, design-driven culture. You'll work shoulder to shoulder with artists, designers, and gameplay engineers to ship polished features."
+  },
+  {
+    "id": "110",
+    "title": "iOS Engineer",
+    "company": {
+      "name": "Meridian Bank",
+      "about": "Meridian Bank is a leading retail bank investing heavily in its mobile-first future."
+    },
+    "location": "New York, NY (Office)",
+    "salary": { "min": 130000, "max": 170000, "currency": "USD" },
+    "description": "Work from our Manhattan headquarters building secure banking features for millions of customers. You'll collaborate closely with security, compliance, and design teams in a fast-paced, in-office environment."
+  },
+  {
+    "id": "111",
+    "title": "Mobile Engineering Manager",
+    "company": {
+      "name": "Tata Digital",
+      "about": "Tata Digital builds consumer super-apps used across India."
+    },
+    "location": "Bangalore, India (On-site)",
+    "salary": { "min": 4500000, "max": 6500000, "currency": "INR" },
+    "description": "Lead a team of iOS and Android engineers from our Bangalore campus. You'll set technical direction, grow engineers, and partner with product to deliver features at massive scale. On-site role with relocation support."
+  },
+  {
+    "id": "112",
+    "title": "Junior iOS Developer (Hybrid)",
+    "company": {
+      "name": "Kestrel Media",
+      "about": "Kestrel Media is a digital publisher reaching tens of millions of readers."
+    },
+    "location": "London, UK (Hybrid — 3 days office)",
+    "salary": { "min": 38000, "max": 52000, "currency": "GBP" },
+    "description": "A hybrid role split between our London office and home. Great opportunity for an early-career developer to learn from a seasoned team while building reader-facing iOS features in SwiftUI."
+  },
+  {
+    "id": "113",
+    "title": "Senior Mobile Engineer",
+    "company": {
+      "name": "Helios Maps",
+      "about": "Helios Maps builds the location intelligence layer behind hundreds of apps."
+    },
+    "location": "Berlin, Germany (On-site)",
+    "salary": { "min": 85000, "max": 115000, "currency": "EUR" },
+    "description": "Join our Berlin engineering hub to work on high-performance map rendering and location SDKs. On-site collaboration with a tight-knit, senior team. Deep iOS performance experience valued."
+  },
+  {
+    "id": "114",
+    "title": "iOS Software Engineer",
+    "company": {
+      "name": "Aurora Labs",
+      "about": "Aurora Labs builds privacy-first mobile experiences used by millions of people worldwide."
+    },
+    "location": "Austin, TX (Office)",
+    "salary": { "min": 120000, "max": 155000, "currency": "USD" },
+    "description": "Our growing Austin office is hiring iOS engineers to build privacy-preserving features end to end. You'll work in-person with a product-focused team that values craftsmanship and a strong testing culture."
+  },
+  {
+    "id": "115",
+    "title": "Staff iOS Engineer (Hybrid)",
+    "company": {
+      "name": "Cobalt Finance",
+      "about": "Cobalt Finance is reimagining personal banking for a mobile-first generation."
+    },
+    "location": "Toronto, Canada (Hybrid)",
+    "salary": { "min": 170000, "max": 220000, "currency": "USD" },
+    "description": "Drive cross-team architecture for our flagship banking app. Hybrid schedule based out of our Toronto office. You'll set standards for concurrency, modularization, and automated testing across the mobile org."
+  },
+  {
+    "id": "116",
+    "title": "iOS Developer",
+    "company": {
+      "name": "Sakura Tech",
+      "about": "Sakura Tech builds productivity tools loved by teams across Asia."
+    },
+    "location": "Tokyo, Japan (On-site)",
+    "salary": { "min": 9000000, "max": 12000000, "currency": "JPY" },
+    "description": "Build delightful productivity features from our Tokyo office. You'll join a small, senior team and own iOS features from design through release. Japanese language skills helpful but not required."
+  },
+  {
+    "id": "117",
+    "title": "Lead iOS Engineer",
+    "company": {
+      "name": "Brightwave Health",
+      "about": "Brightwave is a health-tech startup on a mission to make quality care accessible to everyone."
+    },
+    "location": "Boston, MA (Office)",
+    "salary": { "min": 155000, "max": 200000, "currency": "USD" },
+    "description": "Lead iOS development from our Boston HQ, partnering with clinical and design experts to ship accessible, patient-facing apps. On-site role with a mission-driven team."
+  }
+]
